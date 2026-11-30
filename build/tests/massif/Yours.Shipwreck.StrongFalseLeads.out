@@ -1,0 +1,850 @@
+desc: --time-unit=B --peak-inaccuracy=0 --massif-out-file=/work/hw/hw5/hw5/build/tests/massif/Yours.Shipwreck.StrongFalseLeads.out
+cmd: /work/hw/hw5/hw5/build/tests/performance_tests --gtest_filter=Shipwreck.StrongFalseLeads
+time_unit: B
+#-----------
+snapshot=0
+#-----------
+time=0
+mem_heap_B=0
+mem_heap_extra_B=0
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=1
+#-----------
+time=160488
+mem_heap_B=81815
+mem_heap_extra_B=881
+mem_stacks_B=0
+heap_tree=detailed
+n4: 81815 (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+ n1: 72704 0x4929243: ??? (in /usr/lib/aarch64-linux-gnu/libstdc++.so.6.0.28)
+  n1: 72704 0x400E8B3: call_init.part.0 (dl-init.c:72)
+   n1: 72704 0x400E9B3: call_init (dl-init.c:30)
+    n1: 72704 0x400E9B3: _dl_init (dl-init.c:119)
+     n0: 72704 0x4001183: ??? (in /usr/lib/aarch64-linux-gnu/ld-2.31.so)
+ n1: 4096 0x4AFA1E7: _IO_file_doallocate (filedoalloc.c:101)
+  n1: 4096 0x4B09183: _IO_doallocbuf (genops.c:347)
+   n1: 4096 0x4B084A7: _IO_file_overflow@@GLIBC_2.17 (fileops.c:745)
+    n1: 4096 0x4B075E7: _IO_new_file_xsputn (fileops.c:1244)
+     n1: 4096 0x4B075E7: _IO_file_xsputn@@GLIBC_2.17 (fileops.c:1197)
+      n1: 4096 0x4AF0C0F: __vfprintf_internal (vfprintf-internal.c:1373)
+       n1: 4096 0x4B75B3F: __printf_chk (printf_chk.c:33)
+        n1: 4096 0x110E43: printf (stdio2.h:107)
+         n0: 4096 0x110E43: main (gtest_main.cc:43)
+ n0: 3055 in 38 places, all below massif's threshold (1.00%)
+ n1: 1960 0x1328AF: testing::internal::MakeAndRegisterTestInfo(char const*, char const*, char const*, char const*, testing::internal::CodeLocation, void const*, void (*)(), void (*)(), testing::internal::TestFactoryBase*) (gtest.cc:2588)
+  n0: 1960 in 7 places, all below massif's threshold (1.00%)
+#-----------
+snapshot=2
+#-----------
+time=413424
+mem_heap_B=334531
+mem_heap_extra_B=893
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=3
+#-----------
+time=622664
+mem_heap_B=488799
+mem_heap_extra_B=3145
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=4
+#-----------
+time=885704
+mem_heap_B=336187
+mem_heap_extra_B=909
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=5
+#-----------
+time=1140336
+mem_heap_B=81635
+mem_heap_extra_B=829
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=6
+#-----------
+time=1517040
+mem_heap_B=453647
+mem_heap_extra_B=2353
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=7
+#-----------
+time=1823920
+mem_heap_B=334827
+mem_heap_extra_B=853
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=8
+#-----------
+time=2077136
+mem_heap_B=81635
+mem_heap_extra_B=829
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=9
+#-----------
+time=2332192
+mem_heap_B=334675
+mem_heap_extra_B=893
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=10
+#-----------
+time=2630200
+mem_heap_B=349983
+mem_heap_extra_B=1049
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=11
+#-----------
+time=2898768
+mem_heap_B=81635
+mem_heap_extra_B=829
+mem_stacks_B=0
+heap_tree=detailed
+n4: 81635 (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+ n1: 72704 0x4929243: ??? (in /usr/lib/aarch64-linux-gnu/libstdc++.so.6.0.28)
+  n1: 72704 0x400E8B3: call_init.part.0 (dl-init.c:72)
+   n1: 72704 0x400E9B3: call_init (dl-init.c:30)
+    n1: 72704 0x400E9B3: _dl_init (dl-init.c:119)
+     n0: 72704 0x4001183: ??? (in /usr/lib/aarch64-linux-gnu/ld-2.31.so)
+ n1: 4096 0x4AFA1E7: _IO_file_doallocate (filedoalloc.c:101)
+  n1: 4096 0x4B09183: _IO_doallocbuf (genops.c:347)
+   n1: 4096 0x4B084A7: _IO_file_overflow@@GLIBC_2.17 (fileops.c:745)
+    n1: 4096 0x4B075E7: _IO_new_file_xsputn (fileops.c:1244)
+     n1: 4096 0x4B075E7: _IO_file_xsputn@@GLIBC_2.17 (fileops.c:1197)
+      n1: 4096 0x4AF0C0F: __vfprintf_internal (vfprintf-internal.c:1373)
+       n1: 4096 0x4B75B3F: __printf_chk (printf_chk.c:33)
+        n1: 4096 0x110E43: printf (stdio2.h:107)
+         n0: 4096 0x110E43: main (gtest_main.cc:43)
+ n0: 2875 in 50 places, all below massif's threshold (1.00%)
+ n1: 1960 0x1328AF: testing::internal::MakeAndRegisterTestInfo(char const*, char const*, char const*, char const*, testing::internal::CodeLocation, void const*, void (*)(), void (*)(), testing::internal::TestFactoryBase*) (gtest.cc:2588)
+  n0: 1960 in 7 places, all below massif's threshold (1.00%)
+#-----------
+snapshot=12
+#-----------
+time=3153824
+mem_heap_B=334675
+mem_heap_extra_B=893
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=13
+#-----------
+time=3357560
+mem_heap_B=488231
+mem_heap_extra_B=3249
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=14
+#-----------
+time=3559384
+mem_heap_B=343579
+mem_heap_extra_B=909
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=15
+#-----------
+time=3821408
+mem_heap_B=81635
+mem_heap_extra_B=829
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=16
+#-----------
+time=4076464
+mem_heap_B=334675
+mem_heap_extra_B=893
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=17
+#-----------
+time=4411768
+mem_heap_B=349983
+mem_heap_extra_B=1049
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=18
+#-----------
+time=4680336
+mem_heap_B=81635
+mem_heap_extra_B=829
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=19
+#-----------
+time=4935392
+mem_heap_B=334675
+mem_heap_extra_B=893
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=20
+#-----------
+time=5251864
+mem_heap_B=522655
+mem_heap_extra_B=3401
+mem_stacks_B=0
+heap_tree=detailed
+n5: 522655 (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+ n1: 252800 0x11425B: allocate (new_allocator.h:114)
+  n1: 252800 0x11425B: allocate (alloc_traits.h:443)
+   n1: 252800 0x11425B: _M_allocate (stl_vector.h:343)
+    n1: 252800 0x11425B: reserve (vector.tcc:78)
+     n1: 252800 0x11425B: shipwreck_tests::makePerformanceScenario(shipwreck_tests::ScenarioSettings const&, unsigned int, std::optional<Location>) (performance_scenarios.h:205)
+      n1: 252800 0x1110C7: (anonymous namespace)::checkWreckScenarios(Shipwreck&, shipwreck_tests::ScenarioSettings const&, unsigned int) (performance_tests.cpp:25)
+       n1: 252800 0x1112A7: Shipwreck_StrongFalseLeads_Test::TestBody() (performance_tests.cpp:39)
+        n1: 252800 0x147A2F: HandleSehExceptionsInMethodIfSupported<testing::Test, void> (gtest.cc:2433)
+         n1: 252800 0x147A2F: void testing::internal::HandleExceptionsInMethodIfSupported<testing::Test, void>(testing::Test*, void (testing::Test::*)(), char const*) (gtest.cc:2469)
+          n1: 252800 0x13A737: testing::Test::Run() [clone .part.0] (gtest.cc:2508)
+           n1: 252800 0x13A9F3: Run (gtest.cc:2499)
+            n1: 252800 0x13A9F3: testing::TestInfo::Run() [clone .part.0] (gtest.cc:2684)
+             n1: 252800 0x13AB77: Run (gtest.cc:2658)
+              n1: 252800 0x13AB77: testing::TestSuite::Run() [clone .part.0] (gtest.cc:2816)
+               n1: 252800 0x13B30B: Run (gtest.cc:2796)
+                n1: 252800 0x13B30B: testing::internal::UnitTestImpl::RunAllTests() (gtest.cc:5338)
+                 n1: 252800 0x13B4FB: HandleSehExceptionsInMethodIfSupported<testing::internal::UnitTestImpl, bool> (gtest.cc:2433)
+                  n1: 252800 0x13B4FB: HandleExceptionsInMethodIfSupported<testing::internal::UnitTestImpl, bool> (gtest.cc:2469)
+                   n1: 252800 0x13B4FB: testing::UnitTest::Run() (gtest.cc:4925)
+                    n1: 252800 0x110E57: RUN_ALL_TESTS (gtest.h:2473)
+                     n0: 252800 0x110E57: main (gtest_main.cc:45)
+ n1: 125332 0x11485F: allocate (new_allocator.h:114)
+  n1: 125332 0x11485F: allocate (alloc_traits.h:443)
+   n1: 125332 0x11485F: _M_allocate (stl_vector.h:343)
+    n1: 125332 0x11485F: reserve (vector.tcc:78)
+     n1: 125332 0x11485F: createRobots (simulated_mothership.cpp:25)
+      n1: 125332 0x11485F: SimulatedMothership::SimulatedMothership(Scenario const&) (simulated_mothership.cpp:52)
+       n1: 125332 0x112C07: Shipwreck::checkSearch(Scenario const&) (search_test_fixture.h:32)
+        n1: 125332 0x1110D3: (anonymous namespace)::checkWreckScenarios(Shipwreck&, shipwreck_tests::ScenarioSettings const&, unsigned int) (performance_tests.cpp:25)
+         n1: 125332 0x1112A7: Shipwreck_StrongFalseLeads_Test::TestBody() (performance_tests.cpp:39)
+          n1: 125332 0x147A2F: HandleSehExceptionsInMethodIfSupported<testing::Test, void> (gtest.cc:2433)
+           n1: 125332 0x147A2F: void testing::internal::HandleExceptionsInMethodIfSupported<testing::Test, void>(testing::Test*, void (testing::Test::*)(), char const*) (gtest.cc:2469)
+            n1: 125332 0x13A737: testing::Test::Run() [clone .part.0] (gtest.cc:2508)
+             n1: 125332 0x13A9F3: Run (gtest.cc:2499)
+              n1: 125332 0x13A9F3: testing::TestInfo::Run() [clone .part.0] (gtest.cc:2684)
+               n1: 125332 0x13AB77: Run (gtest.cc:2658)
+                n1: 125332 0x13AB77: testing::TestSuite::Run() [clone .part.0] (gtest.cc:2816)
+                 n1: 125332 0x13B30B: Run (gtest.cc:2796)
+                  n1: 125332 0x13B30B: testing::internal::UnitTestImpl::RunAllTests() (gtest.cc:5338)
+                   n1: 125332 0x13B4FB: HandleSehExceptionsInMethodIfSupported<testing::internal::UnitTestImpl, bool> (gtest.cc:2433)
+                    n1: 125332 0x13B4FB: HandleExceptionsInMethodIfSupported<testing::internal::UnitTestImpl, bool> (gtest.cc:2469)
+                     n1: 125332 0x13B4FB: testing::UnitTest::Run() (gtest.cc:4925)
+                      n1: 125332 0x110E57: RUN_ALL_TESTS (gtest.h:2473)
+                       n0: 125332 0x110E57: main (gtest_main.cc:45)
+ n1: 72704 0x4929243: ??? (in /usr/lib/aarch64-linux-gnu/libstdc++.so.6.0.28)
+  n1: 72704 0x400E8B3: call_init.part.0 (dl-init.c:72)
+   n1: 72704 0x400E9B3: call_init (dl-init.c:30)
+    n1: 72704 0x400E9B3: _dl_init (dl-init.c:119)
+     n0: 72704 0x4001183: ??? (in /usr/lib/aarch64-linux-gnu/ld-2.31.so)
+ n1: 49040 0x1150BF: allocate (new_allocator.h:114)
+  n1: 49040 0x1150BF: allocate (alloc_traits.h:443)
+   n1: 49040 0x1150BF: _M_allocate (stl_vector.h:343)
+    n1: 49040 0x1150BF: void std::vector<int, std::allocator<int> >::_M_realloc_insert<int const&>(__gnu_cxx::__normal_iterator<int*, std::vector<int, std::allocator<int> > >, int const&) (vector.tcc:440)
+     n1: 49040 0x116BEB: push_back (stl_vector.h:1195)
+      n1: 49040 0x116BEB: SeafloorSurvey::recordDebris(Location) (seafloor_survey.cpp:11)
+       n1: 49040 0x11639F: Search::findShipwreck() (search.cpp:61)
+        n1: 49040 0x112C27: Shipwreck::checkSearch(Scenario const&) (search_test_fixture.h:37)
+         n1: 49040 0x1110D3: (anonymous namespace)::checkWreckScenarios(Shipwreck&, shipwreck_tests::ScenarioSettings const&, unsigned int) (performance_tests.cpp:25)
+          n1: 49040 0x1112A7: Shipwreck_StrongFalseLeads_Test::TestBody() (performance_tests.cpp:39)
+           n1: 49040 0x147A2F: HandleSehExceptionsInMethodIfSupported<testing::Test, void> (gtest.cc:2433)
+            n1: 49040 0x147A2F: void testing::internal::HandleExceptionsInMethodIfSupported<testing::Test, void>(testing::Test*, void (testing::Test::*)(), char const*) (gtest.cc:2469)
+             n1: 49040 0x13A737: testing::Test::Run() [clone .part.0] (gtest.cc:2508)
+              n1: 49040 0x13A9F3: Run (gtest.cc:2499)
+               n1: 49040 0x13A9F3: testing::TestInfo::Run() [clone .part.0] (gtest.cc:2684)
+                n1: 49040 0x13AB77: Run (gtest.cc:2658)
+                 n1: 49040 0x13AB77: testing::TestSuite::Run() [clone .part.0] (gtest.cc:2816)
+                  n1: 49040 0x13B30B: Run (gtest.cc:2796)
+                   n1: 49040 0x13B30B: testing::internal::UnitTestImpl::RunAllTests() (gtest.cc:5338)
+                    n1: 49040 0x13B4FB: HandleSehExceptionsInMethodIfSupported<testing::internal::UnitTestImpl, bool> (gtest.cc:2433)
+                     n1: 49040 0x13B4FB: HandleExceptionsInMethodIfSupported<testing::internal::UnitTestImpl, bool> (gtest.cc:2469)
+                      n1: 49040 0x13B4FB: testing::UnitTest::Run() (gtest.cc:4925)
+                       n1: 49040 0x110E57: RUN_ALL_TESTS (gtest.h:2473)
+                        n0: 49040 0x110E57: main (gtest_main.cc:45)
+ n0: 22779 in 49 places, all below massif's threshold (1.00%)
+#-----------
+snapshot=21
+#-----------
+time=5426112
+mem_heap_B=353407
+mem_heap_extra_B=993
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=22
+#-----------
+time=5698048
+mem_heap_B=81635
+mem_heap_extra_B=829
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=23
+#-----------
+time=5953104
+mem_heap_B=334675
+mem_heap_extra_B=893
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=24
+#-----------
+time=6305160
+mem_heap_B=336187
+mem_heap_extra_B=893
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=25
+#-----------
+time=6559776
+mem_heap_B=81635
+mem_heap_extra_B=829
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=26
+#-----------
+time=6814832
+mem_heap_B=334675
+mem_heap_extra_B=893
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=27
+#-----------
+time=7172464
+mem_heap_B=353643
+mem_heap_extra_B=1061
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=28
+#-----------
+time=7444704
+mem_heap_B=81635
+mem_heap_extra_B=829
+mem_stacks_B=0
+heap_tree=detailed
+n4: 81635 (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+ n1: 72704 0x4929243: ??? (in /usr/lib/aarch64-linux-gnu/libstdc++.so.6.0.28)
+  n1: 72704 0x400E8B3: call_init.part.0 (dl-init.c:72)
+   n1: 72704 0x400E9B3: call_init (dl-init.c:30)
+    n1: 72704 0x400E9B3: _dl_init (dl-init.c:119)
+     n0: 72704 0x4001183: ??? (in /usr/lib/aarch64-linux-gnu/ld-2.31.so)
+ n1: 4096 0x4AFA1E7: _IO_file_doallocate (filedoalloc.c:101)
+  n1: 4096 0x4B09183: _IO_doallocbuf (genops.c:347)
+   n1: 4096 0x4B084A7: _IO_file_overflow@@GLIBC_2.17 (fileops.c:745)
+    n1: 4096 0x4B075E7: _IO_new_file_xsputn (fileops.c:1244)
+     n1: 4096 0x4B075E7: _IO_file_xsputn@@GLIBC_2.17 (fileops.c:1197)
+      n1: 4096 0x4AF0C0F: __vfprintf_internal (vfprintf-internal.c:1373)
+       n1: 4096 0x4B75B3F: __printf_chk (printf_chk.c:33)
+        n1: 4096 0x110E43: printf (stdio2.h:107)
+         n0: 4096 0x110E43: main (gtest_main.cc:43)
+ n0: 2875 in 50 places, all below massif's threshold (1.00%)
+ n1: 1960 0x1328AF: testing::internal::MakeAndRegisterTestInfo(char const*, char const*, char const*, char const*, testing::internal::CodeLocation, void const*, void (*)(), void (*)(), testing::internal::TestFactoryBase*) (gtest.cc:2588)
+  n0: 1960 in 7 places, all below massif's threshold (1.00%)
+#-----------
+snapshot=29
+#-----------
+time=7699760
+mem_heap_B=334675
+mem_heap_extra_B=893
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=30
+#-----------
+time=7915024
+mem_heap_B=491186
+mem_heap_extra_B=3166
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=31
+#-----------
+time=8160984
+mem_heap_B=365974
+mem_heap_extra_B=1314
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=32
+#-----------
+time=8445808
+mem_heap_B=81635
+mem_heap_extra_B=829
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=33
+#-----------
+time=8700864
+mem_heap_B=334675
+mem_heap_extra_B=893
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=34
+#-----------
+time=8917392
+mem_heap_B=496003
+mem_heap_extra_B=3485
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=35
+#-----------
+time=9134472
+mem_heap_B=343983
+mem_heap_extra_B=953
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=36
+#-----------
+time=9396944
+mem_heap_B=81635
+mem_heap_extra_B=829
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=37
+#-----------
+time=9652000
+mem_heap_B=334675
+mem_heap_extra_B=893
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=38
+#-----------
+time=9993112
+mem_heap_B=531039
+mem_heap_extra_B=3369
+mem_stacks_B=0
+heap_tree=peak
+n6: 531039 (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+ n1: 252800 0x11425B: allocate (new_allocator.h:114)
+  n1: 252800 0x11425B: allocate (alloc_traits.h:443)
+   n1: 252800 0x11425B: _M_allocate (stl_vector.h:343)
+    n1: 252800 0x11425B: reserve (vector.tcc:78)
+     n1: 252800 0x11425B: shipwreck_tests::makePerformanceScenario(shipwreck_tests::ScenarioSettings const&, unsigned int, std::optional<Location>) (performance_scenarios.h:205)
+      n1: 252800 0x1110C7: (anonymous namespace)::checkWreckScenarios(Shipwreck&, shipwreck_tests::ScenarioSettings const&, unsigned int) (performance_tests.cpp:25)
+       n1: 252800 0x1112A7: Shipwreck_StrongFalseLeads_Test::TestBody() (performance_tests.cpp:39)
+        n1: 252800 0x147A2F: HandleSehExceptionsInMethodIfSupported<testing::Test, void> (gtest.cc:2433)
+         n1: 252800 0x147A2F: void testing::internal::HandleExceptionsInMethodIfSupported<testing::Test, void>(testing::Test*, void (testing::Test::*)(), char const*) (gtest.cc:2469)
+          n1: 252800 0x13A737: testing::Test::Run() [clone .part.0] (gtest.cc:2508)
+           n1: 252800 0x13A9F3: Run (gtest.cc:2499)
+            n1: 252800 0x13A9F3: testing::TestInfo::Run() [clone .part.0] (gtest.cc:2684)
+             n1: 252800 0x13AB77: Run (gtest.cc:2658)
+              n1: 252800 0x13AB77: testing::TestSuite::Run() [clone .part.0] (gtest.cc:2816)
+               n1: 252800 0x13B30B: Run (gtest.cc:2796)
+                n1: 252800 0x13B30B: testing::internal::UnitTestImpl::RunAllTests() (gtest.cc:5338)
+                 n1: 252800 0x13B4FB: HandleSehExceptionsInMethodIfSupported<testing::internal::UnitTestImpl, bool> (gtest.cc:2433)
+                  n1: 252800 0x13B4FB: HandleExceptionsInMethodIfSupported<testing::internal::UnitTestImpl, bool> (gtest.cc:2469)
+                   n1: 252800 0x13B4FB: testing::UnitTest::Run() (gtest.cc:4925)
+                    n1: 252800 0x110E57: RUN_ALL_TESTS (gtest.h:2473)
+                     n0: 252800 0x110E57: main (gtest_main.cc:45)
+ n1: 125828 0x11485F: allocate (new_allocator.h:114)
+  n1: 125828 0x11485F: allocate (alloc_traits.h:443)
+   n1: 125828 0x11485F: _M_allocate (stl_vector.h:343)
+    n1: 125828 0x11485F: reserve (vector.tcc:78)
+     n1: 125828 0x11485F: createRobots (simulated_mothership.cpp:25)
+      n1: 125828 0x11485F: SimulatedMothership::SimulatedMothership(Scenario const&) (simulated_mothership.cpp:52)
+       n1: 125828 0x112C07: Shipwreck::checkSearch(Scenario const&) (search_test_fixture.h:32)
+        n1: 125828 0x1110D3: (anonymous namespace)::checkWreckScenarios(Shipwreck&, shipwreck_tests::ScenarioSettings const&, unsigned int) (performance_tests.cpp:25)
+         n1: 125828 0x1112A7: Shipwreck_StrongFalseLeads_Test::TestBody() (performance_tests.cpp:39)
+          n1: 125828 0x147A2F: HandleSehExceptionsInMethodIfSupported<testing::Test, void> (gtest.cc:2433)
+           n1: 125828 0x147A2F: void testing::internal::HandleExceptionsInMethodIfSupported<testing::Test, void>(testing::Test*, void (testing::Test::*)(), char const*) (gtest.cc:2469)
+            n1: 125828 0x13A737: testing::Test::Run() [clone .part.0] (gtest.cc:2508)
+             n1: 125828 0x13A9F3: Run (gtest.cc:2499)
+              n1: 125828 0x13A9F3: testing::TestInfo::Run() [clone .part.0] (gtest.cc:2684)
+               n1: 125828 0x13AB77: Run (gtest.cc:2658)
+                n1: 125828 0x13AB77: testing::TestSuite::Run() [clone .part.0] (gtest.cc:2816)
+                 n1: 125828 0x13B30B: Run (gtest.cc:2796)
+                  n1: 125828 0x13B30B: testing::internal::UnitTestImpl::RunAllTests() (gtest.cc:5338)
+                   n1: 125828 0x13B4FB: HandleSehExceptionsInMethodIfSupported<testing::internal::UnitTestImpl, bool> (gtest.cc:2433)
+                    n1: 125828 0x13B4FB: HandleExceptionsInMethodIfSupported<testing::internal::UnitTestImpl, bool> (gtest.cc:2469)
+                     n1: 125828 0x13B4FB: testing::UnitTest::Run() (gtest.cc:4925)
+                      n1: 125828 0x110E57: RUN_ALL_TESTS (gtest.h:2473)
+                       n0: 125828 0x110E57: main (gtest_main.cc:45)
+ n1: 72704 0x4929243: ??? (in /usr/lib/aarch64-linux-gnu/libstdc++.so.6.0.28)
+  n1: 72704 0x400E8B3: call_init.part.0 (dl-init.c:72)
+   n1: 72704 0x400E9B3: call_init (dl-init.c:30)
+    n1: 72704 0x400E9B3: _dl_init (dl-init.c:119)
+     n0: 72704 0x4001183: ??? (in /usr/lib/aarch64-linux-gnu/ld-2.31.so)
+ n1: 52832 0x1150BF: allocate (new_allocator.h:114)
+  n1: 52832 0x1150BF: allocate (alloc_traits.h:443)
+   n1: 52832 0x1150BF: _M_allocate (stl_vector.h:343)
+    n1: 52832 0x1150BF: void std::vector<int, std::allocator<int> >::_M_realloc_insert<int const&>(__gnu_cxx::__normal_iterator<int*, std::vector<int, std::allocator<int> > >, int const&) (vector.tcc:440)
+     n1: 52832 0x116BEB: push_back (stl_vector.h:1195)
+      n1: 52832 0x116BEB: SeafloorSurvey::recordDebris(Location) (seafloor_survey.cpp:11)
+       n1: 52832 0x11639F: Search::findShipwreck() (search.cpp:61)
+        n1: 52832 0x112C27: Shipwreck::checkSearch(Scenario const&) (search_test_fixture.h:37)
+         n1: 52832 0x1110D3: (anonymous namespace)::checkWreckScenarios(Shipwreck&, shipwreck_tests::ScenarioSettings const&, unsigned int) (performance_tests.cpp:25)
+          n1: 52832 0x1112A7: Shipwreck_StrongFalseLeads_Test::TestBody() (performance_tests.cpp:39)
+           n1: 52832 0x147A2F: HandleSehExceptionsInMethodIfSupported<testing::Test, void> (gtest.cc:2433)
+            n1: 52832 0x147A2F: void testing::internal::HandleExceptionsInMethodIfSupported<testing::Test, void>(testing::Test*, void (testing::Test::*)(), char const*) (gtest.cc:2469)
+             n1: 52832 0x13A737: testing::Test::Run() [clone .part.0] (gtest.cc:2508)
+              n1: 52832 0x13A9F3: Run (gtest.cc:2499)
+               n1: 52832 0x13A9F3: testing::TestInfo::Run() [clone .part.0] (gtest.cc:2684)
+                n1: 52832 0x13AB77: Run (gtest.cc:2658)
+                 n1: 52832 0x13AB77: testing::TestSuite::Run() [clone .part.0] (gtest.cc:2816)
+                  n1: 52832 0x13B30B: Run (gtest.cc:2796)
+                   n1: 52832 0x13B30B: testing::internal::UnitTestImpl::RunAllTests() (gtest.cc:5338)
+                    n1: 52832 0x13B4FB: HandleSehExceptionsInMethodIfSupported<testing::internal::UnitTestImpl, bool> (gtest.cc:2433)
+                     n1: 52832 0x13B4FB: HandleExceptionsInMethodIfSupported<testing::internal::UnitTestImpl, bool> (gtest.cc:2469)
+                      n1: 52832 0x13B4FB: testing::UnitTest::Run() (gtest.cc:4925)
+                       n1: 52832 0x110E57: RUN_ALL_TESTS (gtest.h:2473)
+                        n0: 52832 0x110E57: main (gtest_main.cc:45)
+ n0: 18683 in 48 places, all below massif's threshold (1.00%)
+ n1: 8192 0x116853: allocate (new_allocator.h:114)
+  n1: 8192 0x116853: allocate (alloc_traits.h:443)
+   n1: 8192 0x116853: _M_allocate (stl_vector.h:343)
+    n1: 8192 0x116853: void std::vector<RobotSelector::QueueEntry, std::allocator<RobotSelector::QueueEntry> >::_M_realloc_insert<RobotSelector::QueueEntry>(__gnu_cxx::__normal_iterator<RobotSelector::QueueEntry*, std::vector<RobotSelector::QueueEntry, std::allocator<RobotSelector::QueueEntry> > >, RobotSelector::QueueEntry&&) (vector.tcc:440)
+     n1: 8192 0x1165E3: emplace_back<RobotSelector::QueueEntry> (vector.tcc:121)
+      n1: 8192 0x1165E3: push_back (stl_vector.h:1201)
+       n1: 8192 0x1165E3: push (stl_queue.h:637)
+        n2: 8192 0x1165E3: RobotSelector::push(int, int, int) (RobotSelector.cpp:5)
+         n1: 8192 0x11648B: Search::findShipwreck() (search.cpp:69)
+          n1: 8192 0x112C27: Shipwreck::checkSearch(Scenario const&) (search_test_fixture.h:37)
+           n1: 8192 0x1110D3: (anonymous namespace)::checkWreckScenarios(Shipwreck&, shipwreck_tests::ScenarioSettings const&, unsigned int) (performance_tests.cpp:25)
+            n1: 8192 0x1112A7: Shipwreck_StrongFalseLeads_Test::TestBody() (performance_tests.cpp:39)
+             n1: 8192 0x147A2F: HandleSehExceptionsInMethodIfSupported<testing::Test, void> (gtest.cc:2433)
+              n1: 8192 0x147A2F: void testing::internal::HandleExceptionsInMethodIfSupported<testing::Test, void>(testing::Test*, void (testing::Test::*)(), char const*) (gtest.cc:2469)
+               n1: 8192 0x13A737: testing::Test::Run() [clone .part.0] (gtest.cc:2508)
+                n1: 8192 0x13A9F3: Run (gtest.cc:2499)
+                 n1: 8192 0x13A9F3: testing::TestInfo::Run() [clone .part.0] (gtest.cc:2684)
+                  n1: 8192 0x13AB77: Run (gtest.cc:2658)
+                   n1: 8192 0x13AB77: testing::TestSuite::Run() [clone .part.0] (gtest.cc:2816)
+                    n1: 8192 0x13B30B: Run (gtest.cc:2796)
+                     n1: 8192 0x13B30B: testing::internal::UnitTestImpl::RunAllTests() (gtest.cc:5338)
+                      n1: 8192 0x13B4FB: HandleSehExceptionsInMethodIfSupported<testing::internal::UnitTestImpl, bool> (gtest.cc:2433)
+                       n1: 8192 0x13B4FB: HandleExceptionsInMethodIfSupported<testing::internal::UnitTestImpl, bool> (gtest.cc:2469)
+                        n1: 8192 0x13B4FB: testing::UnitTest::Run() (gtest.cc:4925)
+                         n1: 8192 0x110E57: RUN_ALL_TESTS (gtest.h:2473)
+                          n0: 8192 0x110E57: main (gtest_main.cc:45)
+         n0: 0 in 2 places, all below massif's threshold (1.00%)
+#-----------
+snapshot=39
+#-----------
+time=10138384
+mem_heap_B=390351
+mem_heap_extra_B=1377
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=40
+#-----------
+time=10447648
+mem_heap_B=81635
+mem_heap_extra_B=829
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=41
+#-----------
+time=10702704
+mem_heap_B=334675
+mem_heap_extra_B=893
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=42
+#-----------
+time=10991432
+mem_heap_B=513355
+mem_heap_extra_B=3405
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=43
+#-----------
+time=11135944
+mem_heap_B=388531
+mem_heap_extra_B=1573
+mem_stacks_B=0
+heap_tree=detailed
+n6: 388531 (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+ n1: 252800 0x11425B: allocate (new_allocator.h:114)
+  n1: 252800 0x11425B: allocate (alloc_traits.h:443)
+   n1: 252800 0x11425B: _M_allocate (stl_vector.h:343)
+    n1: 252800 0x11425B: reserve (vector.tcc:78)
+     n1: 252800 0x11425B: shipwreck_tests::makePerformanceScenario(shipwreck_tests::ScenarioSettings const&, unsigned int, std::optional<Location>) (performance_scenarios.h:205)
+      n1: 252800 0x1110C7: (anonymous namespace)::checkWreckScenarios(Shipwreck&, shipwreck_tests::ScenarioSettings const&, unsigned int) (performance_tests.cpp:25)
+       n1: 252800 0x1112A7: Shipwreck_StrongFalseLeads_Test::TestBody() (performance_tests.cpp:39)
+        n1: 252800 0x147A2F: HandleSehExceptionsInMethodIfSupported<testing::Test, void> (gtest.cc:2433)
+         n1: 252800 0x147A2F: void testing::internal::HandleExceptionsInMethodIfSupported<testing::Test, void>(testing::Test*, void (testing::Test::*)(), char const*) (gtest.cc:2469)
+          n1: 252800 0x13A737: testing::Test::Run() [clone .part.0] (gtest.cc:2508)
+           n1: 252800 0x13A9F3: Run (gtest.cc:2499)
+            n1: 252800 0x13A9F3: testing::TestInfo::Run() [clone .part.0] (gtest.cc:2684)
+             n1: 252800 0x13AB77: Run (gtest.cc:2658)
+              n1: 252800 0x13AB77: testing::TestSuite::Run() [clone .part.0] (gtest.cc:2816)
+               n1: 252800 0x13B30B: Run (gtest.cc:2796)
+                n1: 252800 0x13B30B: testing::internal::UnitTestImpl::RunAllTests() (gtest.cc:5338)
+                 n1: 252800 0x13B4FB: HandleSehExceptionsInMethodIfSupported<testing::internal::UnitTestImpl, bool> (gtest.cc:2433)
+                  n1: 252800 0x13B4FB: HandleExceptionsInMethodIfSupported<testing::internal::UnitTestImpl, bool> (gtest.cc:2469)
+                   n1: 252800 0x13B4FB: testing::UnitTest::Run() (gtest.cc:4925)
+                    n1: 252800 0x110E57: RUN_ALL_TESTS (gtest.h:2473)
+                     n0: 252800 0x110E57: main (gtest_main.cc:45)
+ n1: 72704 0x4929243: ??? (in /usr/lib/aarch64-linux-gnu/libstdc++.so.6.0.28)
+  n1: 72704 0x400E8B3: call_init.part.0 (dl-init.c:72)
+   n1: 72704 0x400E9B3: call_init (dl-init.c:30)
+    n1: 72704 0x400E9B3: _dl_init (dl-init.c:119)
+     n0: 72704 0x4001183: ??? (in /usr/lib/aarch64-linux-gnu/ld-2.31.so)
+ n1: 47544 0x11485F: allocate (new_allocator.h:114)
+  n1: 47544 0x11485F: allocate (alloc_traits.h:443)
+   n1: 47544 0x11485F: _M_allocate (stl_vector.h:343)
+    n1: 47544 0x11485F: reserve (vector.tcc:78)
+     n1: 47544 0x11485F: createRobots (simulated_mothership.cpp:25)
+      n1: 47544 0x11485F: SimulatedMothership::SimulatedMothership(Scenario const&) (simulated_mothership.cpp:52)
+       n1: 47544 0x112C07: Shipwreck::checkSearch(Scenario const&) (search_test_fixture.h:32)
+        n1: 47544 0x1110D3: (anonymous namespace)::checkWreckScenarios(Shipwreck&, shipwreck_tests::ScenarioSettings const&, unsigned int) (performance_tests.cpp:25)
+         n1: 47544 0x1112A7: Shipwreck_StrongFalseLeads_Test::TestBody() (performance_tests.cpp:39)
+          n1: 47544 0x147A2F: HandleSehExceptionsInMethodIfSupported<testing::Test, void> (gtest.cc:2433)
+           n1: 47544 0x147A2F: void testing::internal::HandleExceptionsInMethodIfSupported<testing::Test, void>(testing::Test*, void (testing::Test::*)(), char const*) (gtest.cc:2469)
+            n1: 47544 0x13A737: testing::Test::Run() [clone .part.0] (gtest.cc:2508)
+             n1: 47544 0x13A9F3: Run (gtest.cc:2499)
+              n1: 47544 0x13A9F3: testing::TestInfo::Run() [clone .part.0] (gtest.cc:2684)
+               n1: 47544 0x13AB77: Run (gtest.cc:2658)
+                n1: 47544 0x13AB77: testing::TestSuite::Run() [clone .part.0] (gtest.cc:2816)
+                 n1: 47544 0x13B30B: Run (gtest.cc:2796)
+                  n1: 47544 0x13B30B: testing::internal::UnitTestImpl::RunAllTests() (gtest.cc:5338)
+                   n1: 47544 0x13B4FB: HandleSehExceptionsInMethodIfSupported<testing::internal::UnitTestImpl, bool> (gtest.cc:2433)
+                    n1: 47544 0x13B4FB: HandleExceptionsInMethodIfSupported<testing::internal::UnitTestImpl, bool> (gtest.cc:2469)
+                     n1: 47544 0x13B4FB: testing::UnitTest::Run() (gtest.cc:4925)
+                      n1: 47544 0x110E57: RUN_ALL_TESTS (gtest.h:2473)
+                       n0: 47544 0x110E57: main (gtest_main.cc:45)
+ n0: 6587 in 48 places, all below massif's threshold (1.00%)
+ n1: 4800 0x114FC3: allocate (new_allocator.h:114)
+  n1: 4800 0x114FC3: allocate (alloc_traits.h:443)
+   n1: 4800 0x114FC3: _M_allocate (stl_vector.h:343)
+    n1: 4800 0x114FC3: std::vector<SimulatedRobot, std::allocator<SimulatedRobot> >::reserve(unsigned long) (vector.tcc:78)
+     n1: 4800 0x114917: createRobots (simulated_mothership.cpp:34)
+      n1: 4800 0x114917: SimulatedMothership::SimulatedMothership(Scenario const&) (simulated_mothership.cpp:52)
+       n1: 4800 0x112C07: Shipwreck::checkSearch(Scenario const&) (search_test_fixture.h:32)
+        n1: 4800 0x1110D3: (anonymous namespace)::checkWreckScenarios(Shipwreck&, shipwreck_tests::ScenarioSettings const&, unsigned int) (performance_tests.cpp:25)
+         n1: 4800 0x1112A7: Shipwreck_StrongFalseLeads_Test::TestBody() (performance_tests.cpp:39)
+          n1: 4800 0x147A2F: HandleSehExceptionsInMethodIfSupported<testing::Test, void> (gtest.cc:2433)
+           n1: 4800 0x147A2F: void testing::internal::HandleExceptionsInMethodIfSupported<testing::Test, void>(testing::Test*, void (testing::Test::*)(), char const*) (gtest.cc:2469)
+            n1: 4800 0x13A737: testing::Test::Run() [clone .part.0] (gtest.cc:2508)
+             n1: 4800 0x13A9F3: Run (gtest.cc:2499)
+              n1: 4800 0x13A9F3: testing::TestInfo::Run() [clone .part.0] (gtest.cc:2684)
+               n1: 4800 0x13AB77: Run (gtest.cc:2658)
+                n1: 4800 0x13AB77: testing::TestSuite::Run() [clone .part.0] (gtest.cc:2816)
+                 n1: 4800 0x13B30B: Run (gtest.cc:2796)
+                  n1: 4800 0x13B30B: testing::internal::UnitTestImpl::RunAllTests() (gtest.cc:5338)
+                   n1: 4800 0x13B4FB: HandleSehExceptionsInMethodIfSupported<testing::internal::UnitTestImpl, bool> (gtest.cc:2433)
+                    n1: 4800 0x13B4FB: HandleExceptionsInMethodIfSupported<testing::internal::UnitTestImpl, bool> (gtest.cc:2469)
+                     n1: 4800 0x13B4FB: testing::UnitTest::Run() (gtest.cc:4925)
+                      n1: 4800 0x110E57: RUN_ALL_TESTS (gtest.h:2473)
+                       n0: 4800 0x110E57: main (gtest_main.cc:45)
+ n1: 4096 0x4AFA1E7: _IO_file_doallocate (filedoalloc.c:101)
+  n1: 4096 0x4B09183: _IO_doallocbuf (genops.c:347)
+   n1: 4096 0x4B084A7: _IO_file_overflow@@GLIBC_2.17 (fileops.c:745)
+    n1: 4096 0x4B075E7: _IO_new_file_xsputn (fileops.c:1244)
+     n1: 4096 0x4B075E7: _IO_file_xsputn@@GLIBC_2.17 (fileops.c:1197)
+      n1: 4096 0x4AF0C0F: __vfprintf_internal (vfprintf-internal.c:1373)
+       n1: 4096 0x4B75B3F: __printf_chk (printf_chk.c:33)
+        n1: 4096 0x110E43: printf (stdio2.h:107)
+         n0: 4096 0x110E43: main (gtest_main.cc:43)
+#-----------
+snapshot=44
+#-----------
+time=11443584
+mem_heap_B=81635
+mem_heap_extra_B=829
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=45
+#-----------
+time=11698640
+mem_heap_B=334675
+mem_heap_extra_B=893
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=46
+#-----------
+time=11914840
+mem_heap_B=491103
+mem_heap_extra_B=3433
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=47
+#-----------
+time=12131312
+mem_heap_B=389143
+mem_heap_extra_B=1545
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=48
+#-----------
+time=12439536
+mem_heap_B=81635
+mem_heap_extra_B=829
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=49
+#-----------
+time=12839592
+mem_heap_B=470107
+mem_heap_extra_B=2541
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=50
+#-----------
+time=12984440
+mem_heap_B=514683
+mem_heap_extra_B=3421
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=51
+#-----------
+time=13130176
+mem_heap_B=408627
+mem_heap_extra_B=1821
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=52
+#-----------
+time=13458160
+mem_heap_B=81635
+mem_heap_extra_B=829
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=53
+#-----------
+time=13713216
+mem_heap_B=334675
+mem_heap_extra_B=893
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=54
+#-----------
+time=13857896
+mem_heap_B=470059
+mem_heap_extra_B=2541
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=55
+#-----------
+time=14002424
+mem_heap_B=467251
+mem_heap_extra_B=2533
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=56
+#-----------
+time=14391520
+mem_heap_B=81635
+mem_heap_extra_B=829
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=57
+#-----------
+time=14646576
+mem_heap_B=334675
+mem_heap_extra_B=893
+mem_stacks_B=0
+heap_tree=detailed
+n4: 334675 (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+ n1: 252800 0x11425B: allocate (new_allocator.h:114)
+  n1: 252800 0x11425B: allocate (alloc_traits.h:443)
+   n1: 252800 0x11425B: _M_allocate (stl_vector.h:343)
+    n1: 252800 0x11425B: reserve (vector.tcc:78)
+     n1: 252800 0x11425B: shipwreck_tests::makePerformanceScenario(shipwreck_tests::ScenarioSettings const&, unsigned int, std::optional<Location>) (performance_scenarios.h:205)
+      n1: 252800 0x1110C7: (anonymous namespace)::checkWreckScenarios(Shipwreck&, shipwreck_tests::ScenarioSettings const&, unsigned int) (performance_tests.cpp:25)
+       n1: 252800 0x1112A7: Shipwreck_StrongFalseLeads_Test::TestBody() (performance_tests.cpp:39)
+        n1: 252800 0x147A2F: HandleSehExceptionsInMethodIfSupported<testing::Test, void> (gtest.cc:2433)
+         n1: 252800 0x147A2F: void testing::internal::HandleExceptionsInMethodIfSupported<testing::Test, void>(testing::Test*, void (testing::Test::*)(), char const*) (gtest.cc:2469)
+          n1: 252800 0x13A737: testing::Test::Run() [clone .part.0] (gtest.cc:2508)
+           n1: 252800 0x13A9F3: Run (gtest.cc:2499)
+            n1: 252800 0x13A9F3: testing::TestInfo::Run() [clone .part.0] (gtest.cc:2684)
+             n1: 252800 0x13AB77: Run (gtest.cc:2658)
+              n1: 252800 0x13AB77: testing::TestSuite::Run() [clone .part.0] (gtest.cc:2816)
+               n1: 252800 0x13B30B: Run (gtest.cc:2796)
+                n1: 252800 0x13B30B: testing::internal::UnitTestImpl::RunAllTests() (gtest.cc:5338)
+                 n1: 252800 0x13B4FB: HandleSehExceptionsInMethodIfSupported<testing::internal::UnitTestImpl, bool> (gtest.cc:2433)
+                  n1: 252800 0x13B4FB: HandleExceptionsInMethodIfSupported<testing::internal::UnitTestImpl, bool> (gtest.cc:2469)
+                   n1: 252800 0x13B4FB: testing::UnitTest::Run() (gtest.cc:4925)
+                    n1: 252800 0x110E57: RUN_ALL_TESTS (gtest.h:2473)
+                     n0: 252800 0x110E57: main (gtest_main.cc:45)
+ n1: 72704 0x4929243: ??? (in /usr/lib/aarch64-linux-gnu/libstdc++.so.6.0.28)
+  n1: 72704 0x400E8B3: call_init.part.0 (dl-init.c:72)
+   n1: 72704 0x400E9B3: call_init (dl-init.c:30)
+    n1: 72704 0x400E9B3: _dl_init (dl-init.c:119)
+     n0: 72704 0x4001183: ??? (in /usr/lib/aarch64-linux-gnu/ld-2.31.so)
+ n0: 5075 in 50 places, all below massif's threshold (1.00%)
+ n1: 4096 0x4AFA1E7: _IO_file_doallocate (filedoalloc.c:101)
+  n1: 4096 0x4B09183: _IO_doallocbuf (genops.c:347)
+   n1: 4096 0x4B084A7: _IO_file_overflow@@GLIBC_2.17 (fileops.c:745)
+    n1: 4096 0x4B075E7: _IO_new_file_xsputn (fileops.c:1244)
+     n1: 4096 0x4B075E7: _IO_file_xsputn@@GLIBC_2.17 (fileops.c:1197)
+      n1: 4096 0x4AF0C0F: __vfprintf_internal (vfprintf-internal.c:1373)
+       n1: 4096 0x4B75B3F: __printf_chk (printf_chk.c:33)
+        n1: 4096 0x110E43: printf (stdio2.h:107)
+         n0: 4096 0x110E43: main (gtest_main.cc:43)
+#-----------
+snapshot=58
+#-----------
+time=14791336
+mem_heap_B=470159
+mem_heap_extra_B=2521
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=59
+#-----------
+time=14937808
+mem_heap_B=513679
+mem_heap_extra_B=3345
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=60
+#-----------
+time=15083064
+mem_heap_B=423463
+mem_heap_extra_B=1905
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=61
+#-----------
+time=15425968
+mem_heap_B=81635
+mem_heap_extra_B=829
+mem_stacks_B=0
+heap_tree=empty

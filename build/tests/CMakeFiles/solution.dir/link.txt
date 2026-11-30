@@ -1,0 +1,2 @@
+/usr/bin/ar qc libsolution.a  CMakeFiles/solution.dir/work/hw/hw5/hw5/RobotSelector.cpp.o CMakeFiles/solution.dir/work/hw/hw5/hw5/examples/using_data_structures.cpp.o CMakeFiles/solution.dir/work/hw/hw5/hw5/seafloor_survey.cpp.o CMakeFiles/solution.dir/work/hw/hw5/hw5/search.cpp.o
+/usr/bin/ranlib libsolution.a

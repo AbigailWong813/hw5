@@ -1,0 +1,1 @@
+/usr/bin/c++     CMakeFiles/performance_tests.dir/shipwreck_tests/performance_tests.cpp.o  -o performance_tests  libsimulator.a libsolution.a libgtest_main.a -lpthread 

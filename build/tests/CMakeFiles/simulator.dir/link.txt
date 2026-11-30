@@ -1,0 +1,2 @@
+/usr/bin/ar qc libsimulator.a  CMakeFiles/simulator.dir/work/hw/hw5/hw5/.support/simulator/scenario.cpp.o CMakeFiles/simulator.dir/work/hw/hw5/hw5/.support/simulator/simulated_robot.cpp.o CMakeFiles/simulator.dir/work/hw/hw5/hw5/.support/simulator/simulated_mothership.cpp.o
+/usr/bin/ranlib libsimulator.a

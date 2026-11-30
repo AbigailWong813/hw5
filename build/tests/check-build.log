@@ -1,0 +1,36 @@
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /work/hw/hw5/hw5/build/tests
+make[1]: Entering directory '/work/hw/hw5/hw5/build/tests'
+make[2]: Entering directory '/work/hw/hw5/hw5/build/tests'
+make[3]: Entering directory '/work/hw/hw5/hw5/build/tests'
+make[3]: Entering directory '/work/hw/hw5/hw5/build/tests'
+make[3]: Leaving directory '/work/hw/hw5/hw5/build/tests'
+make[3]: Leaving directory '/work/hw/hw5/hw5/build/tests'
+[ 38%] Built target gtest_main
+[ 38%] Built target simulator
+make[3]: Entering directory '/work/hw/hw5/hw5/build/tests'
+make[3]: Entering directory '/work/hw/hw5/hw5/build/tests'
+make[3]: Leaving directory '/work/hw/hw5/hw5/build/tests'
+[ 50%] Built target simulator_tests
+Scanning dependencies of target solution
+make[3]: Leaving directory '/work/hw/hw5/hw5/build/tests'
+make[3]: Entering directory '/work/hw/hw5/hw5/build/tests'
+[ 55%] Building CXX object CMakeFiles/solution.dir/work/hw/hw5/hw5/search.cpp.o
+[ 61%] Linking CXX static library libsolution.a
+make[3]: Leaving directory '/work/hw/hw5/hw5/build/tests'
+[ 77%] Built target solution
+make[3]: Entering directory '/work/hw/hw5/hw5/build/tests'
+make[3]: Entering directory '/work/hw/hw5/hw5/build/tests'
+make[3]: Leaving directory '/work/hw/hw5/hw5/build/tests'
+make[3]: Leaving directory '/work/hw/hw5/hw5/build/tests'
+make[3]: Entering directory '/work/hw/hw5/hw5/build/tests'
+make[3]: Entering directory '/work/hw/hw5/hw5/build/tests'
+[ 88%] Linking CXX executable basic_tests
+[ 88%] Linking CXX executable performance_tests
+make[3]: Leaving directory '/work/hw/hw5/hw5/build/tests'
+[ 94%] Built target basic_tests
+make[3]: Leaving directory '/work/hw/hw5/hw5/build/tests'
+[100%] Built target performance_tests
+make[2]: Leaving directory '/work/hw/hw5/hw5/build/tests'
+make[1]: Leaving directory '/work/hw/hw5/hw5/build/tests'

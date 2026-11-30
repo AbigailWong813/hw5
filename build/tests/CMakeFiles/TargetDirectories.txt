@@ -1,0 +1,8 @@
+/work/hw/hw5/hw5/build/tests/CMakeFiles/edit_cache.dir
+/work/hw/hw5/hw5/build/tests/CMakeFiles/simulator_tests.dir
+/work/hw/hw5/hw5/build/tests/CMakeFiles/rebuild_cache.dir
+/work/hw/hw5/hw5/build/tests/CMakeFiles/performance_tests.dir
+/work/hw/hw5/hw5/build/tests/CMakeFiles/basic_tests.dir
+/work/hw/hw5/hw5/build/tests/CMakeFiles/solution.dir
+/work/hw/hw5/hw5/build/tests/CMakeFiles/simulator.dir
+/work/hw/hw5/hw5/build/tests/CMakeFiles/gtest_main.dir
